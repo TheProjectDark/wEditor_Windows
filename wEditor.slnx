@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="wEditor/wEditor.vcxproj" Id="b2eb0519-b9c0-48a3-86aa-400dddcb6de9" />
+</Solution>
