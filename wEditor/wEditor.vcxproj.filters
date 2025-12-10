@@ -33,9 +33,27 @@
     <ClInclude Include="resource4.h">
       <Filter>Header Files</Filter>
     </ClInclude>
+    <ClInclude Include="SyntaxHighlighter\SyntaxHighlightCPP.h">
+      <Filter>Source Files</Filter>
+    </ClInclude>
+    <ClInclude Include="SyntaxHighlighter\SyntaxHighlighter.h">
+      <Filter>Source Files</Filter>
+    </ClInclude>
+    <ClInclude Include="SyntaxHighlighter\SyntaxHighlightPython.h">
+      <Filter>Source Files</Filter>
+    </ClInclude>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="main.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="SyntaxHighlighter\SyntaxHighlightCPP.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="SyntaxHighlighter\SyntaxHighlighter.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="SyntaxHighlighter\SyntaxHighlightPython.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
   </ItemGroup>

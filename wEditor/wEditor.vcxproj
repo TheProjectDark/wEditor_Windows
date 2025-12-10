@@ -25,9 +25,15 @@
     <ClInclude Include="resource2.h" />
     <ClInclude Include="resource3.h" />
     <ClInclude Include="resource4.h" />
+    <ClInclude Include="SyntaxHighlighter\SyntaxHighlightCPP.h" />
+    <ClInclude Include="SyntaxHighlighter\SyntaxHighlighter.h" />
+    <ClInclude Include="SyntaxHighlighter\SyntaxHighlightPython.h" />
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="main.cpp" />
+    <ClCompile Include="SyntaxHighlighter\SyntaxHighlightCPP.cpp" />
+    <ClCompile Include="SyntaxHighlighter\SyntaxHighlighter.cpp" />
+    <ClCompile Include="SyntaxHighlighter\SyntaxHighlightPython.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ResourceCompile Include="wEditor1.rc" />
